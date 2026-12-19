@@ -1,0 +1,25 @@
+#cloud-config
+timezone: Europe/Rome
+write_files:
+  - path: /opt/veeam/hostmanager/veeamhostmanager-init.cfg
+    permissions: '0600'
+    content: |
+      {
+        "veeamadmin": {
+          "password": "YOUR_PASSWORD_HERE",
+          "isMfaEnabled": false
+        },
+        "veeamso": {
+          "isEnabled": false
+        },
+        "ntp": {
+          "servers": [
+            "0.europe.pool.ntp.org",
+            "1.europe.pool.ntp.org",
+            "2.europe.pool.ntp.org"
+          ]
+        },
+        "vbrLicense": {
+          "licenseBase64": "YOUR_ENCODED_LICENSE_FILE_HERE"
+        }
+      }

@@ -1,0 +1,16 @@
+variable "vsphere_user" { description = "vsphere username" }
+variable "vsphere_password" { description = "vsphere password" }
+variable "vsphere_server" { description = "vsphere_server" }
+variable "vsphere_datacenter" { description = "vsphere datacenter name" }
+variable "vsphere_datastore" { description = "datastore for the VM disks" }
+variable "vsphere_iso_datastore" { description = "datastore holding the ISO files" }
+variable "vsphere_cluster" { description = "vsphere_cluster" }
+variable "vsphere_network" { description = "vsphere_network" }
+variable "host_name" { description = "host_name" }
+variable "host_cpu" { default = 8 }
+variable "host_ram_mb" { default = 20480 }
+variable "host_disk_gb" { default = 240 }
+variable "host_data_disk_gb" { default = 240 }
+variable "host_vm_folder" { default = "core" }
+variable "host_mac" { description = "static MAC address, in the 00:50:56:00:00:00 - 00:50:56:3F:FF:FF range" }
+variable "veeam_iso_path" { description = "path of the Veeam appliance ISO on the ISO datastore" }
